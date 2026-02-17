@@ -1,0 +1,11 @@
+﻿<svg width="220" height="220" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="220" rx="20" fill="#F3EBDD"/>
+  <circle cx="110" cy="92" r="46" fill="#F7C8A8" stroke="#2D3338" stroke-width="4"/>
+  <path d="M66 92 C72 48, 152 45, 156 92 C151 67, 136 48, 110 48 C84 48, 69 66, 66 92 Z" fill="#2C2F34"/>
+  <circle cx="94" cy="94" r="4.5" fill="#2D3338"/>
+  <circle cx="126" cy="94" r="4.5" fill="#2D3338"/>
+  <path d="M96 113 C103 121, 117 121, 124 113" stroke="#C46A6A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="76" y="142" width="68" height="48" rx="12" fill="#FDFCF9" stroke="#D3C8B6" stroke-width="3"/>
+  <line x1="110" y1="148" x2="110" y2="186" stroke="#415D7A" stroke-width="7"/>
+  <text x="43" y="208" fill="#2F3D4A" font-size="16" font-family="sans-serif">ともだち AI</text>
+</svg>
